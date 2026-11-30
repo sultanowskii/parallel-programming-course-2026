@@ -1,0 +1,14 @@
+{
+  "P": 12,
+  "platform": "macOS-15.7.3-arm64-arm-64bit",
+  "compiler": "Apple clang version 16.0.0 (clang-1600.0.26.6)",
+  "stage2_seconds": 20,
+  "stage2_warmup": 5,
+  "mock_threads": 8,
+  "connections": 8,
+  "async_inflight": 512,
+  "min_budget_ms": 80,
+  "stage1_repeats": 5,
+  "stage1_warmup": 1,
+  "schedule_sha256": "c0523277c3f260f3482c2947cd3e08f882904186cc79d3a20e6194a5d2e0da7d"
+}

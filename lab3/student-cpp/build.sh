@@ -42,7 +42,7 @@ for s in "${srcs[@]}"; do
   objs+=("$o")
 done
 failed=0
-for p in "${pids[@]}"; do wait "$p" || failed=1; done
+for p in ${pids[@]+"${pids[@]}"}; do wait "$p" || failed=1; done
 [ $failed = 0 ] || { echo "build failed" >&2; exit 1; }
 "$CXX" "${FLAGS[@]}" "${objs[@]}" -o out/harness
 echo "built $(pwd)/out/harness"

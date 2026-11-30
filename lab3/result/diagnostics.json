@@ -1,0 +1,98 @@
+[
+  {
+    "impl": "blocking",
+    "pool": 128,
+    "rate": 25,
+    "lines": [
+      "DIAG searches=625 calls=23386 service_ms=76.134 calls_per_search=37.4176 busy=70.0882 capacity=128 min_budget_ms=80 active_max=128 queue_max=58 queue_wait_ms=0.137067 queue_wait_max_ms=0.636 airline_load_max=0.4 expired_queued=0 skipped_budget=0"
+    ]
+  },
+  {
+    "impl": "blocking",
+    "pool": 128,
+    "rate": 50,
+    "lines": [
+      "DIAG searches=1250 calls=46179 service_ms=69.7223 calls_per_search=36.9432 busy=127.259 capacity=128 min_budget_ms=80 active_max=128 queue_max=442 queue_wait_ms=152.505 queue_wait_max_ms=209.797 airline_load_max=0.6 expired_queued=424 skipped_budget=204"
+    ]
+  },
+  {
+    "impl": "blocking",
+    "pool": 256,
+    "rate": 25,
+    "lines": [
+      "DIAG searches=625 calls=23367 service_ms=76.3836 calls_per_search=37.3872 busy=70.3943 capacity=256 min_budget_ms=80 active_max=128 queue_max=58 queue_wait_ms=0.156854 queue_wait_max_ms=0.76625 airline_load_max=0.35 expired_queued=0 skipped_budget=0"
+    ]
+  },
+  {
+    "impl": "blocking",
+    "pool": 256,
+    "rate": 50,
+    "lines": [
+      "DIAG searches=1250 calls=46773 service_ms=75.9384 calls_per_search=37.4184 busy=139.966 capacity=256 min_budget_ms=80 active_max=215 queue_max=59 queue_wait_ms=0.0957768 queue_wait_max_ms=0.566042 airline_load_max=0.6 expired_queued=0 skipped_budget=0"
+    ]
+  },
+  {
+    "impl": "blocking",
+    "pool": 256,
+    "rate": 75,
+    "lines": [
+      "DIAG searches=1876 calls=70408 service_ms=75.8557 calls_per_search=37.5309 busy=209.587 capacity=256 min_budget_ms=80 active_max=256 queue_max=59 queue_wait_ms=0.161298 queue_wait_max_ms=13.7502 airline_load_max=0.75 expired_queued=0 skipped_budget=0"
+    ]
+  },
+  {
+    "impl": "blocking",
+    "pool": 256,
+    "rate": 100,
+    "lines": [
+      "DIAG searches=2500 calls=92611 service_ms=69.5167 calls_per_search=37.0444 busy=252.811 capacity=256 min_budget_ms=80 active_max=256 queue_max=808 queue_wait_ms=157.549 queue_wait_max_ms=203.637 airline_load_max=0.95 expired_queued=862 skipped_budget=54"
+    ]
+  },
+  {
+    "impl": "async",
+    "pool": 0,
+    "rate": 25,
+    "lines": [
+      "DIAG searches=625 calls=23345 service_ms=76.4477 calls_per_search=37.352 busy=70.2085 capacity=512 min_budget_ms=80 active_max=128 queue_max=58 queue_wait_ms=0.150718 queue_wait_max_ms=0.70975 airline_load_max=0.35 expired_queued=0 skipped_budget=0"
+    ]
+  },
+  {
+    "impl": "async",
+    "pool": 0,
+    "rate": 50,
+    "lines": [
+      "DIAG searches=1250 calls=46812 service_ms=75.8268 calls_per_search=37.4496 busy=140.16 capacity=512 min_budget_ms=80 active_max=224 queue_max=59 queue_wait_ms=0.116571 queue_wait_max_ms=1.36037 airline_load_max=0.55 expired_queued=0 skipped_budget=0"
+    ]
+  },
+  {
+    "impl": "async",
+    "pool": 0,
+    "rate": 75,
+    "lines": [
+      "DIAG searches=1876 calls=70475 service_ms=76.1266 calls_per_search=37.5666 busy=210.818 capacity=512 min_budget_ms=80 active_max=299 queue_max=59 queue_wait_ms=0.0971999 queue_wait_max_ms=1.44121 airline_load_max=0.7 expired_queued=0 skipped_budget=0"
+    ]
+  },
+  {
+    "impl": "async",
+    "pool": 0,
+    "rate": 100,
+    "lines": [
+      "DIAG searches=2500 calls=93613 service_ms=75.8972 calls_per_search=37.4452 busy=278.999 capacity=512 min_budget_ms=80 active_max=374 queue_max=61 queue_wait_ms=0.0901861 queue_wait_max_ms=0.621958 airline_load_max=1 expired_queued=0 skipped_budget=0"
+    ]
+  },
+  {
+    "impl": "async",
+    "pool": 0,
+    "rate": 150,
+    "lines": [
+      "DIAG searches=3751 calls=140260 service_ms=75.7502 calls_per_search=37.3927 busy=417.229 capacity=512 min_budget_ms=80 active_max=512 queue_max=61 queue_wait_ms=0.0942956 queue_wait_max_ms=34.8533 airline_load_max=1 expired_queued=0 skipped_budget=0"
+    ]
+  },
+  {
+    "impl": "async",
+    "pool": 0,
+    "rate": 200,
+    "lines": [
+      "DIAG searches=5000 calls=185005 service_ms=69.6599 calls_per_search=37.001 busy=505.902 capacity=512 min_budget_ms=80 active_max=512 queue_max=1443 queue_wait_ms=157.018 queue_wait_max_ms=199.779 airline_load_max=1 expired_queued=1807 skipped_budget=102"
+    ]
+  }
+]
