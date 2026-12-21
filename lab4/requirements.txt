@@ -1,0 +1,2 @@
+matplotlib==3.9.4
+pypdf==5.9.0
